@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-alabaster: #EDE6D8;
+  --color-parchment: #FAF5EC;
+  --color-sandstone: #E3D7C3;
+  --color-sandstone-light: #EFE6D6;
+  --color-maroon: #6E0D0D;
+  --color-maroon-dark: #4F0808;
+  --color-umber: #6E5945;
+  --color-gold: #B3965E;
+  --color-ink: #0F0D0C;
+  --color-ink-muted: #29231E;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .animate-marquee,
+.marquee-wrapper:focus-within .animate-marquee {
+  animation-play-state: paused;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior-y: contain;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    color: var(--color-ink);
+    background-color: var(--color-alabaster);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
