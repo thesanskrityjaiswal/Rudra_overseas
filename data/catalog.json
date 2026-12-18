@@ -1,0 +1,1653 @@
+{
+  "categories": [
+    "Jute Bags",
+    "Beach Mats",
+    "Scrunchies",
+    "Bandanas",
+    "Beach Wear",
+    "Beach Accessories",
+    "Canvas Bag",
+    "Kanni Shawl with Handmade Work",
+    "Screen Printed Scarf",
+    "Garments Bucket",
+    "Unisex Muffler",
+    "Square Scarf",
+    "dupatta"
+  ],
+  "products": [
+    {
+      "id": "jute-bags-style-01",
+      "name": "Jute Bag — Style 01",
+      "category": "Jute Bags",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Banana",
+        "Sugarcane",
+        "Linen"
+      ],
+      "description": "Signature Bengal jute bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Jute_bag1.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Jute Bag Style 01",
+      "featured": true
+    },
+    {
+      "id": "jute-bags-style-02",
+      "name": "Jute Bag — Style 02",
+      "category": "Jute Bags",
+      "primaryFabric": "Banana",
+      "availableFabrics": [
+        "Banana",
+        "Cotton",
+        "Sugarcane"
+      ],
+      "description": "Signature Bengal jute bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Jute_bag2.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Jute Bag Style 02"
+    },
+    {
+      "id": "jute-bags-style-03",
+      "name": "Jute Bag — Style 03",
+      "category": "Jute Bags",
+      "primaryFabric": "Sugarcane",
+      "availableFabrics": [
+        "Sugarcane",
+        "Cotton",
+        "Corn",
+        "Banana"
+      ],
+      "description": "Signature Bengal jute bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Jute_bag3.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Jute Bag Style 03"
+    },
+    {
+      "id": "jute-bags-style-04",
+      "name": "Jute Bag — Style 04",
+      "category": "Jute Bags",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Linen",
+        "Sugarcane"
+      ],
+      "description": "Signature Bengal jute bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Jute_bag4.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Jute Bag Style 04"
+    },
+    {
+      "id": "jute-bags-style-05",
+      "name": "Jute Bag — Style 05",
+      "category": "Jute Bags",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Sugarcane",
+        "Banana"
+      ],
+      "description": "Signature Bengal jute bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Jute_bag5.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Jute Bag Style 05"
+    },
+    {
+      "id": "jute-bags-style-06",
+      "name": "Jute Bag — Style 06",
+      "category": "Jute Bags",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Banana",
+        "Sugarcane",
+        "Corn"
+      ],
+      "description": "Signature Bengal jute bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Jute_bag6.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Jute Bag Style 06"
+    },
+    {
+      "id": "jute-bags-style-07",
+      "name": "Jute Bag — Style 07",
+      "category": "Jute Bags",
+      "primaryFabric": "Banana",
+      "availableFabrics": [
+        "Banana",
+        "Cotton",
+        "Linen",
+        "Sugarcane"
+      ],
+      "description": "Signature Bengal jute bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Jute_bag7.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Jute Bag Style 07"
+    },
+    {
+      "id": "jute-bags-style-08",
+      "name": "Jute Bag — Style 08",
+      "category": "Jute Bags",
+      "primaryFabric": "Sugarcane",
+      "availableFabrics": [
+        "Sugarcane",
+        "Cotton",
+        "Bamboo",
+        "Banana"
+      ],
+      "description": "Signature Bengal jute bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Jute_bag8.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Jute Bag Style 08"
+    },
+    {
+      "id": "beach-mats-style-01",
+      "name": "Beach Mat — Style 01",
+      "category": "Beach Mats",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Bamboo",
+        "Banana",
+        "Sugarcane"
+      ],
+      "description": "Signature woven beach mat from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_mat1.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Beach Mat Style 01",
+      "featured": true
+    },
+    {
+      "id": "beach-mats-style-02",
+      "name": "Beach Mat — Style 02",
+      "category": "Beach Mats",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Linen",
+        "Sugarcane"
+      ],
+      "description": "Signature woven beach mat from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_mat2.jpeg",
+      "fallbackImage": "/src/assets/images/feel_difference_fabrics_1795627043066.jpg",
+      "imageAlt": "Rudra Overseas Beach Mat Style 02"
+    },
+    {
+      "id": "beach-mats-style-03",
+      "name": "Beach Mat — Style 03",
+      "category": "Beach Mats",
+      "primaryFabric": "Banana",
+      "availableFabrics": [
+        "Banana",
+        "Cotton",
+        "Linen",
+        "Corn"
+      ],
+      "description": "Signature woven beach mat from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_mat3.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Beach Mat Style 03"
+    },
+    {
+      "id": "beach-mats-style-04",
+      "name": "Beach Mat — Style 04",
+      "category": "Beach Mats",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Bamboo",
+        "Sugarcane"
+      ],
+      "description": "Signature woven beach mat from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_mat4.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Beach Mat Style 04"
+    },
+    {
+      "id": "beach-mats-style-05",
+      "name": "Beach Mat — Style 05",
+      "category": "Beach Mats",
+      "primaryFabric": "Sugarcane",
+      "availableFabrics": [
+        "Sugarcane",
+        "Cotton",
+        "Bamboo",
+        "Banana"
+      ],
+      "description": "Signature woven beach mat from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_mat5.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Beach Mat Style 05"
+    },
+    {
+      "id": "beach-mats-style-06",
+      "name": "Beach Mat — Style 06",
+      "category": "Beach Mats",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Linen",
+        "Sugarcane",
+        "Corn"
+      ],
+      "description": "Signature woven beach mat from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_mat6.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Beach Mat Style 06"
+    },
+    {
+      "id": "beach-mats-style-07",
+      "name": "Beach Mat — Style 07",
+      "category": "Beach Mats",
+      "primaryFabric": "Corn",
+      "availableFabrics": [
+        "Corn",
+        "Cotton",
+        "Bamboo",
+        "Linen"
+      ],
+      "description": "Signature woven beach mat from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_mat7.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Beach Mat Style 07"
+    },
+    {
+      "id": "beach-mats-style-08",
+      "name": "Beach Mat — Style 08",
+      "category": "Beach Mats",
+      "primaryFabric": "Aloe Vera",
+      "availableFabrics": [
+        "Aloe Vera",
+        "Cotton",
+        "Bamboo",
+        "Sugarcane"
+      ],
+      "description": "Signature woven beach mat from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_mat8.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Beach Mat Style 08"
+    },
+    {
+      "id": "scrunchies-style-01",
+      "name": "Scrunchie — Style 01",
+      "category": "Scrunchies",
+      "primaryFabric": "Silk",
+      "availableFabrics": [
+        "Silk",
+        "Rose Petals",
+        "Orange",
+        "Soybean"
+      ],
+      "description": "Signature textile scrunchie from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Scrunchy1.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Scrunchie Style 01",
+      "featured": true
+    },
+    {
+      "id": "scrunchies-style-02",
+      "name": "Scrunchie — Style 02",
+      "category": "Scrunchies",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Bamboo",
+        "Aloe Vera"
+      ],
+      "description": "Signature textile scrunchie from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Scrunchy2.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Scrunchie Style 02"
+    },
+    {
+      "id": "scrunchies-style-03",
+      "name": "Scrunchie — Style 03",
+      "category": "Scrunchies",
+      "primaryFabric": "Orange",
+      "availableFabrics": [
+        "Orange",
+        "Silk",
+        "Linen",
+        "Eucalyptus"
+      ],
+      "description": "Signature textile scrunchie from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Scrunchy3.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Scrunchie Style 03"
+    },
+    {
+      "id": "scrunchies-style-04",
+      "name": "Scrunchie — Style 04",
+      "category": "Scrunchies",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Soybean",
+        "Aloe Vera"
+      ],
+      "description": "Signature textile scrunchie from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Scrunchy4.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Scrunchie Style 04"
+    },
+    {
+      "id": "scrunchies-style-05",
+      "name": "Scrunchie — Style 05",
+      "category": "Scrunchies",
+      "primaryFabric": "Soybean",
+      "availableFabrics": [
+        "Soybean",
+        "Silk",
+        "Rose Petals",
+        "Bamboo"
+      ],
+      "description": "Signature textile scrunchie from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Scrunchies5.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Scrunchie Style 05"
+    },
+    {
+      "id": "scrunchies-style-06",
+      "name": "Scrunchie — Style 06",
+      "category": "Scrunchies",
+      "primaryFabric": "Aloe Vera",
+      "availableFabrics": [
+        "Aloe Vera",
+        "Silk",
+        "Cotton",
+        "Orange"
+      ],
+      "description": "Signature textile scrunchie from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Scruncies6.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Scrunchie Style 06"
+    },
+    {
+      "id": "scrunchies-style-07",
+      "name": "Scrunchie — Style 07",
+      "category": "Scrunchies",
+      "primaryFabric": "Eucalyptus",
+      "availableFabrics": [
+        "Eucalyptus",
+        "Silk",
+        "Rose Petals",
+        "Linen"
+      ],
+      "description": "Signature textile scrunchie from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Scruncies7.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Scrunchie Style 07"
+    },
+    {
+      "id": "scrunchies-style-08",
+      "name": "Scrunchie — Style 08",
+      "category": "Scrunchies",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Silk",
+        "Bamboo"
+      ],
+      "description": "Signature textile scrunchie from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Scrunchies8.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Scrunchie Style 08"
+    },
+    {
+      "id": "bandanas-style-01",
+      "name": "Bandana — Style 01",
+      "category": "Bandanas",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Silk",
+        "Linen",
+        "Milk Fabric"
+      ],
+      "description": "Signature artisan bandana from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "dimensionNote": "70/70, 100/100",
+      "image": "/src/assets/images/Bandanas1.jpeg",
+      "fallbackImage": "/src/assets/images/feel_difference_fabrics_1795627043066.jpg",
+      "imageAlt": "Rudra Overseas Bandana Style 01",
+      "featured": true
+    },
+    {
+      "id": "bandanas-style-02",
+      "name": "Bandana — Style 02",
+      "category": "Bandanas",
+      "primaryFabric": "Silk",
+      "availableFabrics": [
+        "Silk",
+        "Orange",
+        "Rose Petals",
+        "Linen"
+      ],
+      "description": "Signature artisan bandana from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "dimensionNote": "70/70, 100/100",
+      "image": "/src/assets/images/Bandanas2.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Bandana Style 02"
+    },
+    {
+      "id": "bandanas-style-03",
+      "name": "Bandana — Style 03",
+      "category": "Bandanas",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Milk Fabric",
+        "Bamboo"
+      ],
+      "description": "Signature artisan bandana from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "dimensionNote": "70/70, 100/100",
+      "image": "/src/assets/images/Bandanas3.jpeg",
+      "fallbackImage": "/src/assets/images/hero_textile_atelier_1795627042126.jpg",
+      "imageAlt": "Rudra Overseas Bandana Style 03"
+    },
+    {
+      "id": "bandanas-style-04",
+      "name": "Bandana — Style 04",
+      "category": "Bandanas",
+      "primaryFabric": "Milk Fabric",
+      "availableFabrics": [
+        "Milk Fabric",
+        "Silk",
+        "Cotton",
+        "Eucalyptus"
+      ],
+      "description": "Signature artisan bandana from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "dimensionNote": "70/70, 100/100",
+      "image": "/src/assets/images/Bandanas4.jpeg",
+      "fallbackImage": "/src/assets/images/feel_difference_fabrics_1795627043066.jpg",
+      "imageAlt": "Rudra Overseas Bandana Style 04"
+    },
+    {
+      "id": "bandanas-style-05",
+      "name": "Bandana — Style 05",
+      "category": "Bandanas",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Cotton",
+        "Bamboo"
+      ],
+      "description": "Signature artisan bandana from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "dimensionNote": "70/70, 100/100",
+      "image": "/src/assets/images/Bandanas5.jpeg",
+      "fallbackImage": "/src/assets/images/feel_difference_fabrics_1795627043066.jpg",
+      "imageAlt": "Rudra Overseas Bandana Style 05"
+    },
+    {
+      "id": "bandanas-style-06",
+      "name": "Bandana — Style 06",
+      "category": "Bandanas",
+      "primaryFabric": "Orange",
+      "availableFabrics": [
+        "Orange",
+        "Silk",
+        "Linen",
+        "Cotton"
+      ],
+      "description": "Signature artisan bandana from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "dimensionNote": "70/70, 100/100",
+      "image": "/src/assets/images/Bandanas6.jpeg",
+      "fallbackImage": "/src/assets/images/feel_difference_fabrics_1795627043066.jpg",
+      "imageAlt": "Rudra Overseas Bandana Style 06"
+    },
+    {
+      "id": "bandanas-style-07",
+      "name": "Bandana — Style 07",
+      "category": "Bandanas",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Eucalyptus",
+        "Aloe Vera"
+      ],
+      "description": "Signature artisan bandana from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "dimensionNote": "70/70, 100/100",
+      "image": "/src/assets/images/Bandanas7.jpeg",
+      "fallbackImage": "/src/assets/images/feel_difference_fabrics_1795627043066.jpg",
+      "imageAlt": "Rudra Overseas Bandana Style 07"
+    },
+    {
+      "id": "bandanas-style-08",
+      "name": "Bandana — Style 08",
+      "category": "Bandanas",
+      "primaryFabric": "Eucalyptus",
+      "availableFabrics": [
+        "Eucalyptus",
+        "Silk",
+        "Cotton",
+        "Soybean"
+      ],
+      "description": "Signature artisan bandana from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "dimensionNote": "70/70, 100/100",
+      "image": "/src/assets/images/Bandanas8.jpeg",
+      "fallbackImage": "/src/assets/images/feel_difference_fabrics_1795627043066.jpg",
+      "imageAlt": "Rudra Overseas Bandana Style 08"
+    },
+    {
+      "id": "beach-wear-style-01",
+      "name": "Beach Wear — Style 01",
+      "category": "Beach Wear",
+      "primaryFabric": "Aloe Vera",
+      "availableFabrics": [
+        "Aloe Vera",
+        "Bamboo",
+        "Cotton",
+        "Linen"
+      ],
+      "description": "Signature beach wear from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_wear1.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Beach Wear Style 01",
+      "featured": true
+    },
+    {
+      "id": "beach-wear-style-02",
+      "name": "Beach Wear — Style 02",
+      "category": "Beach Wear",
+      "primaryFabric": "Soybean",
+      "availableFabrics": [
+        "Soybean",
+        "Eucalyptus",
+        "Bamboo",
+        "Corn"
+      ],
+      "description": "Signature beach wear from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_wear2.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Beach Wear Style 02"
+    },
+    {
+      "id": "beach-wear-style-03",
+      "name": "Beach Wear — Style 03",
+      "category": "Beach Wear",
+      "primaryFabric": "Corn",
+      "availableFabrics": [
+        "Corn",
+        "Cotton",
+        "Linen",
+        "Aloe Vera"
+      ],
+      "description": "Signature beach wear from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_wear3.jpeg",
+      "fallbackImage": "/src/assets/images/feel_difference_fabrics_1795627043066.jpg",
+      "imageAlt": "Rudra Overseas Beach Wear Style 03"
+    },
+    {
+      "id": "beach-wear-style-04",
+      "name": "Beach Wear — Style 04",
+      "category": "Beach Wear",
+      "primaryFabric": "Eucalyptus",
+      "availableFabrics": [
+        "Eucalyptus",
+        "Silk",
+        "Linen",
+        "Bamboo"
+      ],
+      "description": "Signature beach wear from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_wear4.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Beach Wear Style 04"
+    },
+    {
+      "id": "beach-wear-style-05",
+      "name": "Beach Wear — Style 05",
+      "category": "Beach Wear",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Linen",
+        "Aloe Vera"
+      ],
+      "description": "Signature beach wear from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_wear5.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Beach Wear Style 05"
+    },
+    {
+      "id": "beach-wear-style-06",
+      "name": "Beach Wear — Style 06",
+      "category": "Beach Wear",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Soybean",
+        "Eucalyptus"
+      ],
+      "description": "Signature beach wear from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_wear6.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Beach Wear Style 06"
+    },
+    {
+      "id": "beach-wear-style-07",
+      "name": "Beach Wear — Style 07",
+      "category": "Beach Wear",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Bamboo",
+        "Corn",
+        "Aloe Vera"
+      ],
+      "description": "Signature beach wear from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_wear7.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Beach Wear Style 07"
+    },
+    {
+      "id": "beach-wear-style-08",
+      "name": "Beach Wear — Style 08",
+      "category": "Beach Wear",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Eucalyptus",
+        "Bamboo"
+      ],
+      "description": "Signature beach wear from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Beach_wear8.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Beach Wear Style 08"
+    },
+    {
+      "id": "beach-accessories-style-01",
+      "name": "Beach Accessories — Style 01",
+      "category": "Beach Accessories",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Linen",
+        "Bamboo",
+        "Aloe Vera"
+      ],
+      "description": "Signature artisan beach accessory from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Accessories1.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Beach Accessories Style 01",
+      "featured": true
+    },
+    {
+      "id": "beach-accessories-style-02",
+      "name": "Beach Accessories — Style 02",
+      "category": "Beach Accessories",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Silk",
+        "Corn"
+      ],
+      "description": "Signature artisan beach accessory from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Accessories2.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Beach Accessories Style 02"
+    },
+    {
+      "id": "beach-accessories-style-03",
+      "name": "Beach Accessories — Style 03",
+      "category": "Beach Accessories",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Eucalyptus",
+        "Sugarcane"
+      ],
+      "description": "Signature artisan beach accessory from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Accessories3.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Beach Accessories Style 03"
+    },
+    {
+      "id": "beach-accessories-style-04",
+      "name": "Beach Accessories — Style 04",
+      "category": "Beach Accessories",
+      "primaryFabric": "Silk",
+      "availableFabrics": [
+        "Silk",
+        "Rose Petals",
+        "Orange",
+        "Linen"
+      ],
+      "description": "Signature artisan beach accessory from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Accessories4.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Beach Accessories Style 04"
+    },
+    {
+      "id": "beach-accessories-style-05",
+      "name": "Beach Accessories — Style 05",
+      "category": "Beach Accessories",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Cotton",
+        "Aloe Vera"
+      ],
+      "description": "Signature artisan beach accessory from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Accessories5.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Beach Accessories Style 05"
+    },
+    {
+      "id": "beach-accessories-style-06",
+      "name": "Beach Accessories — Style 06",
+      "category": "Beach Accessories",
+      "primaryFabric": "Banana",
+      "availableFabrics": [
+        "Banana",
+        "Cotton",
+        "Sugarcane",
+        "Linen"
+      ],
+      "description": "Signature artisan beach accessory from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Accessories6.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Beach Accessories Style 06"
+    },
+    {
+      "id": "beach-accessories-style-07",
+      "name": "Beach Accessories — Style 07",
+      "category": "Beach Accessories",
+      "primaryFabric": "Orange",
+      "availableFabrics": [
+        "Orange",
+        "Silk",
+        "Soybean",
+        "Bamboo"
+      ],
+      "description": "Signature artisan beach accessory from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Accessories7.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Beach Accessories Style 07"
+    },
+    {
+      "id": "beach-accessories-style-08",
+      "name": "Beach Accessories — Style 08",
+      "category": "Beach Accessories",
+      "primaryFabric": "Aloe Vera",
+      "availableFabrics": [
+        "Aloe Vera",
+        "Cotton",
+        "Eucalyptus",
+        "Corn"
+      ],
+      "description": "Signature artisan beach accessory from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Accessories8.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Beach Accessories Style 08"
+    },
+    {
+      "id": "canvas-bag-style-01",
+      "name": "Canvas Bag — Style 01",
+      "category": "Canvas Bag",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Linen",
+        "Sugarcane",
+        "Banana"
+      ],
+      "description": "Signature heavy organic cotton canvas bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Canvas1.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Canvas Bag Style 01",
+      "featured": true
+    },
+    {
+      "id": "canvas-bag-style-02",
+      "name": "Canvas Bag — Style 02",
+      "category": "Canvas Bag",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Corn",
+        "Sugarcane"
+      ],
+      "description": "Signature heavy organic canvas bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Canvas2.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Canvas Bag Style 02"
+    },
+    {
+      "id": "canvas-bag-style-03",
+      "name": "Canvas Bag — Style 03",
+      "category": "Canvas Bag",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Bamboo",
+        "Linen",
+        "Banana"
+      ],
+      "description": "Signature woven canvas carryall from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Canvas3.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Canvas Bag Style 03"
+    },
+    {
+      "id": "canvas-bag-style-04",
+      "name": "Canvas Bag — Style 04",
+      "category": "Canvas Bag",
+      "primaryFabric": "Sugarcane",
+      "availableFabrics": [
+        "Sugarcane",
+        "Cotton",
+        "Linen",
+        "Corn"
+      ],
+      "description": "Signature woven canvas tote from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Canvas4.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Canvas Bag Style 04"
+    },
+    {
+      "id": "canvas-bag-style-05",
+      "name": "Canvas Bag — Style 05",
+      "category": "Canvas Bag",
+      "primaryFabric": "Banana",
+      "availableFabrics": [
+        "Banana",
+        "Cotton",
+        "Sugarcane",
+        "Linen"
+      ],
+      "description": "Signature artisan canvas bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Canvas5.png",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Canvas Bag Style 05"
+    },
+    {
+      "id": "canvas-bag-style-06",
+      "name": "Canvas Bag — Style 06",
+      "category": "Canvas Bag",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Corn",
+        "Bamboo",
+        "Linen"
+      ],
+      "description": "Signature printed canvas tote from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Canvas6.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Canvas Bag Style 06"
+    },
+    {
+      "id": "canvas-bag-style-07",
+      "name": "Canvas Bag — Style 07",
+      "category": "Canvas Bag",
+      "primaryFabric": "Corn",
+      "availableFabrics": [
+        "Corn",
+        "Cotton",
+        "Linen",
+        "Sugarcane"
+      ],
+      "description": "Signature eco-conscious canvas bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Canvas7.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Canvas Bag Style 07"
+    },
+    {
+      "id": "canvas-bag-style-08",
+      "name": "Canvas Bag — Style 08",
+      "category": "Canvas Bag",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Aloe Vera",
+        "Linen"
+      ],
+      "description": "Signature botanical canvas bag from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Canvas8.jpeg",
+      "fallbackImage": "/src/assets/images/product_jute_canvas_bags_1795627045865.jpg",
+      "imageAlt": "Rudra Overseas Canvas Bag Style 08"
+    },
+    {
+      "id": "kanni-shawl-style-01",
+      "name": "Kanni Shawl — Style 01",
+      "category": "Kanni Shawl with Handmade Work",
+      "primaryFabric": "Milk Fabric",
+      "availableFabrics": [
+        "Milk Fabric",
+        "Silk",
+        "Linen",
+        "Rose Petals"
+      ],
+      "description": "Signature handmade Kanni shawl from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Kanni1.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Kanni Shawl with Handmade Work Style 01",
+      "featured": true
+    },
+    {
+      "id": "kanni-shawl-style-02",
+      "name": "Kanni Shawl — Style 02",
+      "category": "Kanni Shawl with Handmade Work",
+      "primaryFabric": "Silk",
+      "availableFabrics": [
+        "Silk",
+        "Milk Fabric",
+        "Linen",
+        "Eucalyptus"
+      ],
+      "description": "Signature handmade Kanni shawl from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Kanni2.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Kanni Shawl with Handmade Work Style 02"
+    },
+    {
+      "id": "kanni-shawl-style-03",
+      "name": "Kanni Shawl — Style 03",
+      "category": "Kanni Shawl with Handmade Work",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Milk Fabric",
+        "Silk",
+        "Cotton"
+      ],
+      "description": "Signature handmade Kanni shawl from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Kanni3.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Kanni Shawl with Handmade Work Style 03"
+    },
+    {
+      "id": "kanni-shawl-style-04",
+      "name": "Kanni Shawl — Style 04",
+      "category": "Kanni Shawl with Handmade Work",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Milk Fabric",
+        "Soybean"
+      ],
+      "description": "Signature handmade Kanni shawl from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Kanni4.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Kanni Shawl with Handmade Work Style 04"
+    },
+    {
+      "id": "kanni-shawl-style-05",
+      "name": "Kanni Shawl — Style 05",
+      "category": "Kanni Shawl with Handmade Work",
+      "primaryFabric": "Eucalyptus",
+      "availableFabrics": [
+        "Eucalyptus",
+        "Silk",
+        "Milk Fabric",
+        "Bamboo"
+      ],
+      "description": "Signature handmade Kanni shawl from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Kanni5.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Kanni Shawl with Handmade Work Style 05"
+    },
+    {
+      "id": "kanni-shawl-style-06",
+      "name": "Kanni Shawl — Style 06",
+      "category": "Kanni Shawl with Handmade Work",
+      "primaryFabric": "Soybean",
+      "availableFabrics": [
+        "Soybean",
+        "Milk Fabric",
+        "Silk",
+        "Cotton"
+      ],
+      "description": "Signature handmade Kanni shawl from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Kanni6.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Kanni Shawl with Handmade Work Style 06"
+    },
+    {
+      "id": "kanni-shawl-style-07",
+      "name": "Kanni Shawl — Style 07",
+      "category": "Kanni Shawl with Handmade Work",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Linen",
+        "Milk Fabric",
+        "Silk"
+      ],
+      "description": "Signature handmade Kanni shawl from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Kanni7.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Kanni Shawl with Handmade Work Style 07"
+    },
+    {
+      "id": "kanni-shawl-style-08",
+      "name": "Kanni Shawl — Style 08",
+      "category": "Kanni Shawl with Handmade Work",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Milk Fabric",
+        "Silk",
+        "Linen"
+      ],
+      "description": "Signature handmade Kanni shawl from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Kanni8.jpeg",
+      "fallbackImage": "/src/assets/images/technique_embroidery_loom_1795627045666.jpg",
+      "imageAlt": "Rudra Overseas Kanni Shawl with Handmade Work Style 08"
+    },
+    {
+      "id": "screen-printed-scarf-style-01",
+      "name": "Screen Printed Scarf — Style 01",
+      "category": "Screen Printed Scarf",
+      "primaryFabric": "Silk",
+      "availableFabrics": [
+        "Silk",
+        "Linen",
+        "Cotton",
+        "Rose Petals"
+      ],
+      "description": "Signature hand screen printed scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Printed1.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Screen Printed Scarf Style 01",
+      "featured": true
+    },
+    {
+      "id": "screen-printed-scarf-style-02",
+      "name": "Screen Printed Scarf — Style 02",
+      "category": "Screen Printed Scarf",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Silk",
+        "Bamboo"
+      ],
+      "description": "Signature hand screen printed scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Printed2.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Screen Printed Scarf Style 02"
+    },
+    {
+      "id": "screen-printed-scarf-style-03",
+      "name": "Screen Printed Scarf — Style 03",
+      "category": "Screen Printed Scarf",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Linen",
+        "Orange",
+        "Eucalyptus"
+      ],
+      "description": "Signature hand screen printed scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Printed3.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Screen Printed Scarf Style 03"
+    },
+    {
+      "id": "screen-printed-scarf-style-04",
+      "name": "Screen Printed Scarf — Style 04",
+      "category": "Screen Printed Scarf",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Soybean",
+        "Cotton"
+      ],
+      "description": "Signature hand screen printed scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Printed4.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Screen Printed Scarf Style 04"
+    },
+    {
+      "id": "screen-printed-scarf-style-05",
+      "name": "Screen Printed Scarf — Style 05",
+      "category": "Screen Printed Scarf",
+      "primaryFabric": "Orange",
+      "availableFabrics": [
+        "Orange",
+        "Silk",
+        "Linen",
+        "Bamboo"
+      ],
+      "description": "Signature hand screen printed scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Printed5.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Screen Printed Scarf Style 05"
+    },
+    {
+      "id": "screen-printed-scarf-style-06",
+      "name": "Screen Printed Scarf — Style 06",
+      "category": "Screen Printed Scarf",
+      "primaryFabric": "Eucalyptus",
+      "availableFabrics": [
+        "Eucalyptus",
+        "Silk",
+        "Cotton",
+        "Aloe Vera"
+      ],
+      "description": "Signature hand screen printed scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Printed6.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Screen Printed Scarf Style 06"
+    },
+    {
+      "id": "screen-printed-scarf-style-07",
+      "name": "Screen Printed Scarf — Style 07",
+      "category": "Screen Printed Scarf",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Linen",
+        "Corn"
+      ],
+      "description": "Signature hand screen printed scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Printed7.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Screen Printed Scarf Style 07"
+    },
+    {
+      "id": "screen-printed-scarf-style-08",
+      "name": "Screen Printed Scarf — Style 08",
+      "category": "Screen Printed Scarf",
+      "primaryFabric": "Milk Fabric",
+      "availableFabrics": [
+        "Milk Fabric",
+        "Silk",
+        "Linen",
+        "Soybean"
+      ],
+      "description": "Signature hand screen printed scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Printed8.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Screen Printed Scarf Style 08"
+    },
+    {
+      "id": "garments-bucket-style-01",
+      "name": "Garments Bucket — Style 01",
+      "category": "Garments Bucket",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Linen",
+        "Bamboo",
+        "Silk"
+      ],
+      "description": "Signature export garment style from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Garments%20Bucket1.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Garments Bucket Style 01",
+      "featured": true
+    },
+    {
+      "id": "garments-bucket-style-02",
+      "name": "Garments Bucket — Style 02",
+      "category": "Garments Bucket",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Eucalyptus",
+        "Aloe Vera"
+      ],
+      "description": "Signature export garment style from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Garments%20Bucket2.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Garments Bucket Style 02"
+    },
+    {
+      "id": "garments-bucket-style-03",
+      "name": "Garments Bucket — Style 03",
+      "category": "Garments Bucket",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Linen",
+        "Soybean"
+      ],
+      "description": "Signature export garment style from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Garments%20Bucket3.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Garments Bucket Style 03"
+    },
+    {
+      "id": "garments-bucket-style-04",
+      "name": "Garments Bucket — Style 04",
+      "category": "Garments Bucket",
+      "primaryFabric": "Silk",
+      "availableFabrics": [
+        "Silk",
+        "Rose Petals",
+        "Linen",
+        "Cotton"
+      ],
+      "description": "Signature export garment style from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Garments%20Bucket4.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Garments Bucket Style 04"
+    },
+    {
+      "id": "garments-bucket-style-05",
+      "name": "Garments Bucket — Style 05",
+      "category": "Garments Bucket",
+      "primaryFabric": "Aloe Vera",
+      "availableFabrics": [
+        "Aloe Vera",
+        "Cotton",
+        "Bamboo",
+        "Corn"
+      ],
+      "description": "Signature export garment style from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Garments%20Bucket5.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Garments Bucket Style 05"
+    },
+    {
+      "id": "garments-bucket-style-06",
+      "name": "Garments Bucket — Style 06",
+      "category": "Garments Bucket",
+      "primaryFabric": "Eucalyptus",
+      "availableFabrics": [
+        "Eucalyptus",
+        "Silk",
+        "Linen",
+        "Bamboo"
+      ],
+      "description": "Signature export garment style from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Garments%20Bucket6.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Garments Bucket Style 06"
+    },
+    {
+      "id": "garments-bucket-style-07",
+      "name": "Garments Bucket — Style 07",
+      "category": "Garments Bucket",
+      "primaryFabric": "Soybean",
+      "availableFabrics": [
+        "Soybean",
+        "Cotton",
+        "Linen",
+        "Milk Fabric"
+      ],
+      "description": "Signature export garment style from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Garments%20Bucket7.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Garments Bucket Style 07"
+    },
+    {
+      "id": "garments-bucket-style-08",
+      "name": "Garments Bucket — Style 08",
+      "category": "Garments Bucket",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Orange",
+        "Cotton"
+      ],
+      "description": "Signature export garment style from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Garments%20Bucket8.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Garments Bucket Style 08"
+    },
+    {
+      "id": "unisex-muffler-style-01",
+      "name": "Unisex Muffler — Style 01",
+      "category": "Unisex Muffler",
+      "primaryFabric": "Milk Fabric",
+      "availableFabrics": [
+        "Milk Fabric",
+        "Silk",
+        "Linen",
+        "Cotton"
+      ],
+      "description": "Signature woven unisex muffler from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Muffler1.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Unisex Muffler Style 01",
+      "featured": true
+    },
+    {
+      "id": "unisex-muffler-style-02",
+      "name": "Unisex Muffler — Style 02",
+      "category": "Unisex Muffler",
+      "primaryFabric": "Silk",
+      "availableFabrics": [
+        "Silk",
+        "Milk Fabric",
+        "Eucalyptus",
+        "Linen"
+      ],
+      "description": "Signature woven unisex muffler from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Muffler2.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Unisex Muffler Style 02"
+    },
+    {
+      "id": "unisex-muffler-style-03",
+      "name": "Unisex Muffler — Style 03",
+      "category": "Unisex Muffler",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Milk Fabric",
+        "Bamboo"
+      ],
+      "description": "Signature woven unisex muffler from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Muffler3.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Unisex Muffler Style 03"
+    },
+    {
+      "id": "unisex-muffler-style-04",
+      "name": "Unisex Muffler — Style 04",
+      "category": "Unisex Muffler",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Linen",
+        "Milk Fabric",
+        "Soybean"
+      ],
+      "description": "Signature woven unisex muffler from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Muffler4.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Unisex Muffler Style 04"
+    },
+    {
+      "id": "unisex-muffler-style-05",
+      "name": "Unisex Muffler — Style 05",
+      "category": "Unisex Muffler",
+      "primaryFabric": "Bamboo",
+      "availableFabrics": [
+        "Bamboo",
+        "Cotton",
+        "Milk Fabric",
+        "Eucalyptus"
+      ],
+      "description": "Signature woven unisex muffler from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Muffler5.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Unisex Muffler Style 05"
+    },
+    {
+      "id": "unisex-muffler-style-06",
+      "name": "Unisex Muffler — Style 06",
+      "category": "Unisex Muffler",
+      "primaryFabric": "Eucalyptus",
+      "availableFabrics": [
+        "Eucalyptus",
+        "Silk",
+        "Milk Fabric",
+        "Bamboo"
+      ],
+      "description": "Signature woven unisex muffler from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Muffler6.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Unisex Muffler Style 06"
+    },
+    {
+      "id": "unisex-muffler-style-07",
+      "name": "Unisex Muffler — Style 07",
+      "category": "Unisex Muffler",
+      "primaryFabric": "Soybean",
+      "availableFabrics": [
+        "Soybean",
+        "Milk Fabric",
+        "Silk",
+        "Cotton"
+      ],
+      "description": "Signature woven unisex muffler from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Muffler7.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Unisex Muffler Style 07"
+    },
+    {
+      "id": "unisex-muffler-style-08",
+      "name": "Unisex Muffler — Style 08",
+      "category": "Unisex Muffler",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Milk Fabric",
+        "Linen"
+      ],
+      "description": "Signature woven unisex muffler from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Muffler8.jpeg",
+      "fallbackImage": "/src/assets/images/product_accessories_menswear_1795627047014.jpg",
+      "imageAlt": "Rudra Overseas Unisex Muffler Style 08"
+    },
+    {
+      "id": "square-scarf-style-01",
+      "name": "Square Scarf — Style 01",
+      "category": "Square Scarf",
+      "primaryFabric": "Silk",
+      "availableFabrics": [
+        "Silk",
+        "Rose Petals",
+        "Orange",
+        "Linen"
+      ],
+      "description": "Signature artisan square scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Square1.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Square Scarf Style 01",
+      "featured": true
+    },
+    {
+      "id": "square-scarf-style-02",
+      "name": "Square Scarf — Style 02",
+      "category": "Square Scarf",
+      "primaryFabric": "Linen",
+      "availableFabrics": [
+        "Linen",
+        "Cotton",
+        "Silk",
+        "Bamboo"
+      ],
+      "description": "Signature artisan square scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Square2.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Square Scarf Style 02"
+    },
+    {
+      "id": "square-scarf-style-03",
+      "name": "Square Scarf — Style 03",
+      "category": "Square Scarf",
+      "primaryFabric": "Rose Petals",
+      "availableFabrics": [
+        "Rose Petals",
+        "Silk",
+        "Soybean",
+        "Cotton"
+      ],
+      "description": "Signature artisan square scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Square3.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Square Scarf Style 03"
+    },
+    {
+      "id": "square-scarf-style-04",
+      "name": "Square Scarf — Style 04",
+      "category": "Square Scarf",
+      "primaryFabric": "Cotton",
+      "availableFabrics": [
+        "Cotton",
+        "Linen",
+        "Orange",
+        "Eucalyptus"
+      ],
+      "description": "Signature artisan square scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Square4.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Square Scarf Style 04"
+    },
+    {
+      "id": "square-scarf-style-05",
+      "name": "Square Scarf — Style 05",
+      "category": "Square Scarf",
+      "primaryFabric": "Eucalyptus",
+      "availableFabrics": [
+        "Eucalyptus",
+        "Silk",
+        "Cotton",
+        "Aloe Vera"
+      ],
+      "description": "Signature artisan square scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Square5.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Square Scarf Style 05"
+    },
+    {
+      "id": "square-scarf-style-06",
+      "name": "Square Scarf — Style 06",
+      "category": "Square Scarf",
+      "primaryFabric": "Orange",
+      "availableFabrics": [
+        "Orange",
+        "Silk",
+        "Linen",
+        "Bamboo"
+      ],
+      "description": "Signature artisan square scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Square6.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Square Scarf Style 06"
+    },
+    {
+      "id": "square-scarf-style-07",
+      "name": "Square Scarf — Style 07",
+      "category": "Square Scarf",
+      "primaryFabric": "Milk Fabric",
+      "availableFabrics": [
+        "Milk Fabric",
+        "Silk",
+        "Linen",
+        "Soybean"
+      ],
+      "description": "Signature artisan square scarf from Rudra Overseas.",
+      "fabricNote": "100% AZO & PCP Free",
+      "image": "/src/assets/images/Square7.jpeg",
+      "fallbackImage": "/src/assets/images/product_scarves_apparel_1795627044955.jpg",
+      "imageAlt": "Rudra Overseas Square Scarf Style 07"
+    }
+  ],
+  "updatedAt": "2026-12-18T18:02:26.679Z"
+}
