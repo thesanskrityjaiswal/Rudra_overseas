@@ -26,7 +26,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
   productName,
   label,
   iconOnly = false,
-  variant = 'primary',
+  variant = 'whatsapp',
   className = '',
 }) => {
   const href = product
@@ -44,13 +44,9 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
       : 'Chat on WhatsApp');
 
   const styles =
-    variant === 'whatsapp'
-      ? 'bg-[#25D366] text-white hover:bg-[#1EBE5D] border border-[#25D366]'
-      : variant === 'primary'
-      ? 'bg-[#6E0D0D] text-white hover:bg-[#4F0808] border border-[#6E0D0D]'
-      : variant === 'outline'
-      ? 'bg-transparent text-[#6E0D0D] border border-[#6E0D0D]/55 hover:border-[#6E0D0D] hover:bg-[#6E0D0D] hover:text-white'
-      : 'bg-[#FAF5EC] text-[#0F0D0C] border border-[#C8B89E] hover:border-[#6E0D0D] hover:text-[#6E0D0D]';
+    variant === 'outline'
+      ? 'bg-transparent text-[#128C7E] border border-[#25D366] hover:bg-[#25D366] hover:text-white'
+      : 'bg-[#25D366] text-white hover:bg-[#1EBE5D] border border-[#25D366]';
 
   return (
     <a
@@ -59,7 +55,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
       rel="noopener noreferrer"
       aria-label={text}
       title={text}
-      className={`inline-flex items-center justify-center transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6E0D0D] ${
+      className={`inline-flex items-center justify-center transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366] ${
         iconOnly ? 'w-10 h-10 rounded-full' : 'gap-2 px-4 py-2.5 text-xs font-bold tracking-wide'
       } ${styles} ${className}`}
     >

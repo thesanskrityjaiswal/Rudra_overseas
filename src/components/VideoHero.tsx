@@ -22,33 +22,61 @@ export const VideoHero: React.FC<VideoHeroProps> = ({
     video.setAttribute('playsinline', 'true');
     video.setAttribute('webkit-playsinline', 'true');
 
+    let soundUnlocked = false;
+    let retriedOnReady = false;
+
     const tryStartWithSound = async () => {
       if (document.visibilityState !== 'visible') return;
       try {
+        video.volume = 1;
         video.muted = false;
         await video.play();
+        soundUnlocked = true;
+        cleanupUnlockListeners();
       } catch {
         video.muted = true;
         video.play().catch(() => {});
       }
     };
 
-    tryStartWithSound();
-
     const unlockSoundOnFirstGesture = () => {
-      if (video.muted) {
-        video.muted = false;
-        video.volume = 1;
-        if (video.paused) {
-          video.play().catch(() => {});
-        }
+      if (soundUnlocked && !video.muted) {
+        cleanupUnlockListeners();
+        return;
       }
-      if (!video.muted) {
-        window.removeEventListener('click', unlockSoundOnFirstGesture);
-        window.removeEventListener('touchstart', unlockSoundOnFirstGesture);
-        window.removeEventListener('pointerdown', unlockSoundOnFirstGesture);
-        window.removeEventListener('keydown', unlockSoundOnFirstGesture);
+      video.muted = false;
+      video.volume = 1;
+      video
+        .play()
+        .then(() => {
+          soundUnlocked = true;
+          cleanupUnlockListeners();
+        })
+        .catch(() => {});
+    };
+
+    const gestureEvents: Array<keyof WindowEventMap> = [
+      'click',
+      'touchstart',
+      'touchend',
+      'pointerdown',
+      'pointerup',
+      'keydown',
+    ];
+
+    const cleanupUnlockListeners = () => {
+      for (const evt of gestureEvents) {
+        window.removeEventListener(evt, unlockSoundOnFirstGesture, true);
       }
+    };
+
+    const handleReady = () => {
+      if (!soundUnlocked && !retriedOnReady && document.visibilityState === 'visible') {
+        retriedOnReady = true;
+        tryStartWithSound();
+        return;
+      }
+      ensureContinuousPlay();
     };
 
     const ensureContinuousPlay = () => {
@@ -72,11 +100,17 @@ export const VideoHero: React.FC<VideoHeroProps> = ({
       }
     };
 
-    window.addEventListener('click', unlockSoundOnFirstGesture, { passive: true });
-    window.addEventListener('touchstart', unlockSoundOnFirstGesture, { passive: true });
-    window.addEventListener('pointerdown', unlockSoundOnFirstGesture, { passive: true });
-    window.addEventListener('keydown', unlockSoundOnFirstGesture, { passive: true });
-    video.addEventListener('canplay', ensureContinuousPlay);
+    for (const evt of gestureEvents) {
+      window.addEventListener(evt, unlockSoundOnFirstGesture, {
+        capture: true,
+        passive: true,
+      });
+    }
+
+    tryStartWithSound();
+
+    video.addEventListener('loadedmetadata', handleReady);
+    video.addEventListener('canplay', handleReady);
     video.addEventListener('loadeddata', ensureContinuousPlay);
     video.addEventListener('pause', ensureContinuousPlay);
     video.addEventListener('ended', ensureContinuousPlay);
@@ -86,11 +120,9 @@ export const VideoHero: React.FC<VideoHeroProps> = ({
     document.addEventListener('visibilitychange', handleVisibilityChange);
 
     return () => {
-      window.removeEventListener('click', unlockSoundOnFirstGesture);
-      window.removeEventListener('touchstart', unlockSoundOnFirstGesture);
-      window.removeEventListener('pointerdown', unlockSoundOnFirstGesture);
-      window.removeEventListener('keydown', unlockSoundOnFirstGesture);
-      video.removeEventListener('canplay', ensureContinuousPlay);
+      cleanupUnlockListeners();
+      video.removeEventListener('loadedmetadata', handleReady);
+      video.removeEventListener('canplay', handleReady);
       video.removeEventListener('loadeddata', ensureContinuousPlay);
       video.removeEventListener('pause', ensureContinuousPlay);
       video.removeEventListener('ended', ensureContinuousPlay);
@@ -155,3 +187,4 @@ export const VideoHero: React.FC<VideoHeroProps> = ({
     </section>
   );
 };
+

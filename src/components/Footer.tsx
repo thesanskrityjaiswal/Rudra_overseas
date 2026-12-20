@@ -146,12 +146,12 @@ export const Footer: React.FC = () => {
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <p>Kolkata · Delhi · Noida · Mumbai · Denmark</p>
             <span aria-hidden="true" className="text-[#FFE8B8]/60">·</span>
-            <Link
+            {/* <Link
               to="/admin"
               className="text-[#FFE8B8]/85 hover:text-[#FFE8B8] underline underline-offset-4 decoration-[#FFE8B8]/40 transition-colors"
             >
               Admin
-            </Link>
+            </Link> */}
           </div>
         </div>
       </div>
