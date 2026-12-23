@@ -36,7 +36,7 @@ export function buildProductDeepLink(product: ProductItem): string {
   const origin =
     typeof window !== 'undefined' && window.location?.origin
       ? window.location.origin
-      : 'https://www.rudraaoverseas.net';
+      : 'https://www.rudraaoverseas.com';
   return `${origin}/products?category=${encodeURIComponent(product.category)}&product=${encodeURIComponent(product.id)}`;
 }
 
