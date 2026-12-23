@@ -183,7 +183,7 @@ export const COMPANY_INFO = {
       { display: 'Jay@rudraaoverseas.com', href: 'mailto:Jay@rudraaoverseas.com' },
       { display: 'Sales@rudraaoverseas.com', href: 'mailto:Sales@rudraaoverseas.com' },
     ],
-    website: 'www.rudraaoverseas.net',
+    website: 'www.rudraaoverseas.com',
     platforms: [
       'Pinterest',
       'Facebook',
